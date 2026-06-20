@@ -1,0 +1,35 @@
+
+TITLE: Secure Virtual Private Cloud Architecture
+
+OBJECTIVE:
+Design a secure cloud network using public and private subnets.
+
+COMPONENTS:
+
+1. VPC
+2. Public Subnet
+3. Private Subnet
+4. Internet Gateway
+5. NAT Gateway
+6. Bastion Host
+7. Security Groups
+
+ARCHITECTURE:
+
+Public Subnet:
+- Bastion Host
+- NAT Gateway
+
+Private Subnet:
+- Application Server
+- Database Server
+
+SECURITY FEATURES:
+
+- SSH only through Bastion Host
+- Database isolated in private subnet
+- Security Groups restrict access
+- Network ACL protection
+
+RESULT:
+Successfully designed a secure VPC architecture for cloud applications.
